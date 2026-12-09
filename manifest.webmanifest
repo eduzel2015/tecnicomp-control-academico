@@ -1,0 +1,19 @@
+{
+  "name": "TECNICOMP CONTROL ACADÉMICO",
+  "short_name": "TECNICOMP",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fb",
+  "theme_color": "#071a36",
+  "description": "Sistema académico local para TECNICOMP",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
